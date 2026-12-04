@@ -9,8 +9,8 @@
 	"version": "1.0.0",
 	"contents": {
 		"package": {
-			"description": "Proporciona fragments de codi, ressaltat de sintaxi, coincidència de claudàtors i plegament als fitxers Powershell.",
-			"displayName": "Conceptes bàsics del llenguatge Powershell"
+			"description": "Proporciona fragments de codi, ressaltat de sintaxi, coincidència de claudàtors i plegament als fitxers PowerShell.",
+			"displayName": "Conceptes bàsics del llenguatge PowerShell"
 		}
 	}
 }
