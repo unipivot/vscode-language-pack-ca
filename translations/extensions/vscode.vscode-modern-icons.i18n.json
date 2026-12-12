@@ -9,7 +9,8 @@
 	"version": "1.0.0",
 	"contents": {
 		"package": {
-			"description": "Un tema d'icones de fitxer modern per al Visual Studio Code",
+			"colorThemeLabel": "VS Code Modern Color Icons",
+			"description": "Temes d'icones de fitxer moderns, monocroms i en color, per al Visual Studio Code",
 			"displayName": "Icones de fitxer modernes del VS Code",
 			"themeLabel": "VS Code Modern Icons"
 		}
