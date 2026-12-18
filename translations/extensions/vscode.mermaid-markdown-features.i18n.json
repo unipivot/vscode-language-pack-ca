@@ -25,6 +25,7 @@
 			"config.markdown-mermaid.controls.show.never": "No mostris mai els controls.",
 			"config.markdown-mermaid.controls.show.onHoverOrFocus": "Mostra els controls de zoom en passar el ratolí per sobre d'un diagrama o en posar-hi el focus.",
 			"config.markdown-mermaid.darkModeTheme.description": "Tema de Mermaid per defecte per al mode fosc.",
+			"config.markdown-mermaid.interactiveEditing.enabled.description": "Habilita l'edició visual interactiva dels diagrames de flux del Mermaid a l'editor de Markdown.",
 			"config.markdown-mermaid.languages.description": "Llenguatges per defecte al Markdown.",
 			"config.markdown-mermaid.lightModeTheme.description": "Tema de Mermaid per defecte per al mode clar.",
 			"config.markdown-mermaid.maxHeight.markdownDescription": "Alçada màxima dels diagrames. Ha de ser un valor CSS amb unitats, com ara `80vh` o `400px`. Deixeu-ho buit per intentar ajustar automàticament la mida dels diagrames segons el contingut. A l'editor de Markdown, un valor en píxels només limita l'alçada inicial d'un diagrama: encara se'n pot canviar la mida més enllà d'aquest valor.",
